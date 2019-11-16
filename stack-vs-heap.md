@@ -1,0 +1,1 @@
+minor notes of stack vs heap
